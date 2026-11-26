@@ -1,11 +1,6 @@
 <h1 align="center">👋 Olá! Eu sou Ricardo Carvalho</h1>
 <h3 align="center">💻 Desenvolvedor de Software · Sistemas corporativos · Banco de dados · IA aplicada ao desenvolvimento</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ricardohcinfo&color=0e75b6&style=flat-square&label=Visitas" alt="Visitas ao perfil" />
-  <a href="https://github.com/ricardohcinfo"><img src="https://img.shields.io/github/followers/ricardohcinfo?label=Seguidores&style=flat-square&logo=github" alt="Seguidores" /></a>
-</p>
-
 ---
 
 ## 🙋‍♂️ Sobre mim
@@ -72,15 +67,6 @@ Minha trajetória é marcada pela busca de soluções eficientes, melhoria cont�
 - Engenharia de prompts e desenvolvimento assistido por IA
 - Boas práticas de programação e arquitetura de software
 - Modernização de sistemas e novas tecnologias
-
----
-
-## 📊 Estatísticas no GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ricardohcinfo&show_icons=true&locale=pt-br&theme=default&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ricardohcinfo&layout=compact&locale=pt-br&hide_border=true" alt="Linguagens mais usadas" />
-</p>
 
 ---
 
